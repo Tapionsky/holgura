@@ -1,6 +1,6 @@
 :root{
-  --marino:#0B2545;--marino2:#12406A;--teal:#0F5E73;--amarillo:#F7C948;--menta:#2DD4BF;
-  --acento:#1D4ED8;--fondo:#F3F5F9;--texto:#0F1B2D;--texto2:#5B677A;--sobre-marino:#D5E1F0;--linea:#E8EDF4;
+  --marino:#2A1663;--marino2:#4B1F9A;--teal:#6B2FB3;--amarillo:#F7C948;--menta:#2DD4BF;
+  --acento:#6D28D9;--fondo:#F4F1FB;--texto:#1A1033;--texto2:#6B6385;--sobre-marino:#E9DDFB;--linea:#ECE6F8;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -8,7 +8,7 @@ body{margin:0;background:var(--fondo);color:var(--texto);
   font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif}
 a{color:var(--acento)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px;border-radius:6px}
-.cabecera{background:linear-gradient(135deg,var(--marino),var(--marino2) 55%,var(--teal));color:#fff}
+.cabecera{background:radial-gradient(700px 400px at 100% 0%,rgba(195,59,214,.45),rgba(195,59,214,0) 70%),linear-gradient(135deg,var(--marino),var(--marino2) 55%,var(--teal));color:#fff}
 .nav{max-width:880px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:20px;margin-right:auto}
 .marca img{width:36px;height:36px;border-radius:9px}
@@ -22,13 +22,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amarillo);outline-o
 .titulo h1{margin:0;font-size:32px;font-weight:900}
 .titulo p{margin:6px 0 0;color:var(--sobre-marino)}
 main{max-width:880px;margin:-24px auto 0;padding:0 20px 48px}
-.tarjeta{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:24px 26px;margin-bottom:16px;box-shadow:0 2px 10px rgba(11,37,69,.05)}
+.tarjeta{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:24px 26px;margin-bottom:16px;box-shadow:0 2px 10px rgba(42,22,99,.06)}
 .tarjeta h2{margin:0 0 8px;font-size:20px;font-weight:800}
 .tarjeta p,.tarjeta li{color:var(--texto)}
 .tarjeta p:last-child{margin-bottom:0}
 .rejilla{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px}
 .rejilla .tarjeta{margin:0}
-.icono{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#E3EEFF;font-size:20px;margin-bottom:10px}
+.icono{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#EDE4FF;font-size:20px;margin-bottom:10px}
 .boton{display:inline-block;background:var(--amarillo);color:var(--marino);font-weight:800;text-decoration:none;padding:12px 20px;border-radius:12px}
 .secundario{color:var(--texto2);font-size:15px}
 details{border-top:1px solid var(--linea);padding:12px 0}
