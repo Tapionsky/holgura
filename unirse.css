@@ -1,0 +1,9 @@
+[hidden]{display:none!important}
+.invitacion{text-align:center}
+.codigo{font-size:clamp(32px,11vw,52px);font-weight:900;letter-spacing:.06em;color:var(--marino)!important;margin:4px 0 18px;font-variant-numeric:tabular-nums;white-space:nowrap;user-select:all;-webkit-user-select:all}
+.acciones{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.acciones .boton{min-height:48px;border:0;font:inherit;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.boton.claro{background:#EDE4FF}
+.acciones .boton:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.aviso{min-height:1.5em;margin:10px 0 4px;font-weight:700}
+@media (max-width:520px){.acciones .boton{width:100%}.nav{flex-wrap:wrap}}

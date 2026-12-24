@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Join a shared account · Holgura</title>
+<meta name="description" content="Open an invitation to a shared account in Holgura.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../icono.png">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="../unirse.css">
+<script src="../unirse.js" defer></script>
+</head>
+<body>
+<header class="cabecera">
+<nav class="nav" aria-label="Main">
+<a class="marca" href="./"><img src="../logo-120.png" alt="" width="36" height="36">Holgura</a>
+<a class="enlace" href="./">Home</a>
+<a class="enlace" href="privacy.html">Privacy</a>
+<a class="enlace" href="support.html">Support</a>
+<a class="enlace" id="idioma" data-base="../unirse.html" href="../unirse.html" hreflang="es" lang="es">Español</a>
+</nav>
+<div class="titulo">
+<h1>Join a shared account</h1>
+<p>Someone wants to manage an account with you in Holgura.</p>
+</div>
+</header>
+<main>
+<section class="tarjeta invitacion" id="con-codigo" hidden>
+<h2>Your code</h2>
+<p class="codigo" id="codigo" role="text"></p>
+<div class="acciones">
+<a class="boton" id="abrir" href="cuadra://unirse">Open in Holgura</a>
+<button class="boton claro" id="copiar" type="button">Copy code</button>
+</div>
+<p class="aviso" id="aviso" role="status" data-ok="Code copied" data-manual="Press and hold the code to copy it"></p>
+<p class="secundario">The code expires 48 hours after it is created and works only once. Holgura will show you the account and ask you before you join.</p>
+</section>
+<section class="tarjeta" id="sin-codigo">
+<h2>The code is missing</h2>
+<p>The link is not complete. Open it again from the message you received, or ask that person to send it again.</p>
+</section>
+<section class="tarjeta">
+<h2>If “Open in Holgura” does nothing</h2>
+<ol>
+<li>Install Holgura on this phone or update it to the latest version.</li>
+<li>Sign in or create your account. Joining is free.</li>
+<li>Open this link again, or in Holgura go to Settings › Accounts › “I have an invitation code” and type it.</li>
+</ol>
+</section>
+<section class="tarjeta">
+<h2>What the other person will see</h2>
+<p>Your name and whatever is in the shared account. Your other accounts stay private. More details in the <a href="privacy.html">privacy policy</a>.</p>
+</section>
+</main>
+<footer>
+<span>© 2026 Holgura</span>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+<a href="support.html">Support</a>
+</footer>
+</body>
+</html>

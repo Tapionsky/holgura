@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Únete a una cuenta compartida · Holgura</title>
+<meta name="description" content="Abre en Holgura la invitación a una cuenta compartida.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icono.png">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="unirse.css">
+<script src="unirse.js" defer></script>
+</head>
+<body>
+<header class="cabecera">
+<nav class="nav" aria-label="Principal">
+<a class="marca" href="./"><img src="logo-120.png" alt="" width="36" height="36">Holgura</a>
+<a class="enlace" href="./">Inicio</a>
+<a class="enlace" href="privacidad.html">Privacidad</a>
+<a class="enlace" href="soporte.html">Soporte</a>
+<a class="enlace" id="idioma" data-base="en/unirse.html" href="en/unirse.html" hreflang="en" lang="en">English</a>
+</nav>
+<div class="titulo">
+<h1>Únete a una cuenta compartida</h1>
+<p>Alguien quiere llevar una cuenta contigo en Holgura.</p>
+</div>
+</header>
+<main>
+<section class="tarjeta invitacion" id="con-codigo" hidden>
+<h2>Tu código</h2>
+<p class="codigo" id="codigo" role="text"></p>
+<div class="acciones">
+<a class="boton" id="abrir" href="cuadra://unirse">Abrir en Holgura</a>
+<button class="boton claro" id="copiar" type="button">Copiar código</button>
+</div>
+<p class="aviso" id="aviso" role="status" data-ok="Código copiado" data-manual="Mantén pulsado el código para copiarlo"></p>
+<p class="secundario">El código caduca 48 horas después de crearse y sirve una sola vez. Holgura te enseñará la cuenta y te preguntará antes de unirte.</p>
+</section>
+<section class="tarjeta" id="sin-codigo">
+<h2>Falta el código</h2>
+<p>El enlace no está completo. Ábrelo otra vez desde el mensaje que te enviaron o pide a esa persona que te lo reenvíe.</p>
+</section>
+<section class="tarjeta">
+<h2>Si «Abrir en Holgura» no hace nada</h2>
+<ol>
+<li>Instala Holgura en este móvil o actualízala a la última versión.</li>
+<li>Entra o crea tu cuenta. Unirse es gratis.</li>
+<li>Vuelve a abrir este enlace, o ve en Holgura a Ajustes › Cuentas › «Tengo un código de invitación» y escríbelo.</li>
+</ol>
+</section>
+<section class="tarjeta">
+<h2>Qué verá la otra persona</h2>
+<p>Tu nombre y lo que haya en la cuenta compartida. Tus otras cuentas siguen siendo privadas. Más detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
+</section>
+</main>
+<footer>
+<span>© 2026 Holgura</span>
+<a href="privacidad.html">Política de privacidad</a>
+<a href="terminos.html">Condiciones de uso</a>
+<a href="soporte.html">Soporte</a>
+</footer>
+</body>
+</html>
